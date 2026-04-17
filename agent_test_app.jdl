@@ -1,0 +1,23 @@
+application {
+  config {
+    baseName agent_test_app
+    applicationType monolith
+    packageName com.edwardjones
+    authenticationType no
+    databaseType sql
+    prodDatabaseType postgresql
+    devDatabaseType h2Disk
+    clientFramework none
+    cacheProvider ehcache
+    enableSwaggerCodegen false
+    languages [en]
+    skipClient true
+    skipUserManagement true
+    buildTool gradle
+  }
+  entities *
+}
+dto * with mapstruct
+service * with serviceClass
+
+entity X { @id id Long }
